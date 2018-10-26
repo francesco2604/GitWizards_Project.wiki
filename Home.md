@@ -1,4 +1,4 @@
-# GitWizards
+# GitWizards Project
 
 ### Team members:
 * Francesco Gava
