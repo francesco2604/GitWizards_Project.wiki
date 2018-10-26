@@ -7,5 +7,5 @@
 * Daniele Francescatti
 
 ### Links:
-* [Heroku](https://empty1.herokuapp.com/) 
+* [Heroku](https://gitwizardsproject.herokuapp.com/) 
 * [Apiary.io](http://app.apiary.io/gitwizardsproject)
