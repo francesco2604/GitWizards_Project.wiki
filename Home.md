@@ -7,5 +7,5 @@
 * Daniele Francescatti
 
 ### Links:
-* [Heroku] (https://empty1.herokuapp.com/) 
-* [Apiary.io] (app.apiary.io/apiisw2)
+* [Heroku](https://empty1.herokuapp.com/) 
+* [Apiary.io](http://app.apiary.io/apiisw2)
