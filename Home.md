@@ -8,4 +8,4 @@
 
 ### Links:
 * [Heroku](https://empty1.herokuapp.com/) 
-* [Apiary.io](http://app.apiary.io/apiisw2)
+* [Apiary.io](http://app.apiary.io/gitwizardsproject)
