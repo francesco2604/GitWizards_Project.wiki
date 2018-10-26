@@ -1,9 +1,9 @@
 GitWizards
 
-Francesco Gava
-Omar Echbiki
-Alessio Paternoster
-Daniele Francescatti
+* Francesco Gava
+* Omar Echbiki
+* Alessio Paternoster
+* Daniele Francescatti
 
 
 https://empty1.herokuapp.com/
