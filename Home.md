@@ -1,11 +1,11 @@
-GitWizards
+# GitWizards
 
+### Team members:
 * Francesco Gava
 * Omar Echbiki
 * Alessio Paternoster
 * Daniele Francescatti
 
-
-https://empty1.herokuapp.com/
-https://git.heroku.com/empty1.git
-app.apiary.io/apiisw2
+### Links:
+* [Heroku] (https://empty1.herokuapp.com/) 
+* [Apiary.io] (app.apiary.io/apiisw2)
