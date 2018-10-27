@@ -1,11 +1,11 @@
 # GitWizards Project
 
 ### Team members:
-* Francesco Gava
+* Francesco Gava 187861
 * Omar Echbiki
-* Alessio Paternoster
+* Alessio Paternoster 
 * Daniele Francescatti
 
 ### Links:
 * [Heroku](https://gitwizardsproject.herokuapp.com/) 
-* [Apiary.io](http://app.apiary.io/gitwizardsproject)
+* [Apiary.io](https://app.apiary.io/gitwizardsproject)
