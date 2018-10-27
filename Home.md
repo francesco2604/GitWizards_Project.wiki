@@ -8,4 +8,5 @@
 
 ### Links:
 * [Heroku](https://gitwizardsproject.herokuapp.com/) 
-* [Apiary.io](https://app.apiary.io/gitwizardsproject) 
+* [Apiary.io](https://gitwizardsproject.docs.apiary.io/#)
+​
