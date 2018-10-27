@@ -2,7 +2,7 @@
 
 ### Team members:
 * Francesco Gava Mat.187861
-* Omar Echbiki Mat 
+* Omar Echbiki Mat.
 * Alessio Paternoster Mat.180114
 * Daniele Francescatti Mat.180514
 
