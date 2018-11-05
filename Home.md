@@ -8,6 +8,6 @@
 
 ### Links:
 * [Heroku Develop](https://automaticdeploy.herokuapp.com/)
-* [Heroku Master](https://manual-master.herokuapp.com/)
+* [Heroku master](https://manual-master.herokuapp.com/)
 * [Apiary.io](https://gitwizardsproject.docs.apiary.io/#)
 ​
