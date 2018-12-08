@@ -7,7 +7,7 @@
 * Daniele Francescatti Mat.180514
 
 ### Links:
-* [Heroku Develop](https://automaticdeploy.herokuapp.com/)
-* [Heroku master](https://manual-master.herokuapp.com/)
+* [Heroku Develop](https://devgitwizardsproject.herokuapp.com/)
+* [Heroku master](https://gitwizardsproject.herokuapp.com/)
 * [Apiary.io](https://gitwizardsproject.docs.apiary.io/#)
 ​
